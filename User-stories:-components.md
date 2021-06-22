@@ -11,14 +11,13 @@ As a user, I want to
      - Registration makes a component available for pipeline execution
 - S2: Modify a component registration
 - S3: Delete a component registration
-- S4: Utilize a built-in component registry
-     - Without having to install anything extra 
+- S4: Utilize a built-in component registry (without having to install anything extra) 
 - S5: Utilize shared component registries
 - S6: Add a component-node to a pipeline that comprises only of custom components
 - S7: Add a component-node to a pipeline that comprises of custom components and Elyra components
 - S8: Run a pipeline that includes custom components
 - S9: Export a pipeline that includes custom components
-- S10: Utilize a pipeline that was created in a different Elyra deployment
+- S10: Work with pipelines that were created in a different Elyra deployment
 - S11: Learn about components
      - How to manage them
      - How to use them in pipelines
