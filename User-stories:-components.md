@@ -8,7 +8,7 @@ As a user, I want to
 
 - S1: Register a custom component in Elyra
      - Registration makes a component available in the pipeline editor
-     - Registration makes a component available for pipeline execution
+     - Registration makes a component available for pipeline execution/export
 - S2: Modify a component registration
 - S3: Delete a component registration
 - S4: Utilize a built-in component registry (without having to install anything extra) 
